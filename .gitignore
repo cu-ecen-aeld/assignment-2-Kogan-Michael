@@ -6,3 +6,9 @@ crosstool-ng
 aesd-build
 .vscode/
 test.sh.log
+.metadata
+key
+key.pub
+*.pem
+*~
+*.swp
